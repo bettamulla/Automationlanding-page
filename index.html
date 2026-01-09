@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="HannsFree builds hands-free revenue systems for local businesses: Google Profile optimisation + missed-enquiry recovery." />
+  <title>HannsFree — Hands-Free Revenue Systems</title>
+
+  <style>
+    :root{
+      --bg:#06070a;
+      --card:#0c0f16;
+      --text:#e9ecf5;
+      --muted:#a8b0c3;
+      --line:rgba(255,255,255,.08);
+      --accent:#b7ffde;
+      --accent2:#a4c8ff;
+      --shadow:0 24px 80px rgba(0,0,0,.55);
+      --radius:18px;
+      --max:1120px;
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--sans);
+      color:var(--text);
+      background:
+        radial-gradient(900px 500px at 10% 0%, rgba(164,200,255,.14), transparent 60%),
+        radial-gradient(800px 480px at 90% 10%, rgba(183,255,222,.12), transparent 55%),
+        var(--bg);
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max);margin:0 auto;padding:28px 18px 64px}
+    .nav{display:flex;justify-content:space-between;align-items:center}
+    .brand{display:flex;gap:10px;align-items:center;font-weight:700}
+    .logo{
+      width:34px;height:34px;border-radius:10px;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      display:grid;place-items:center;color:#000;font-weight:900;
+    }
+    .btn{
+      padding:12px 16px;border-radius:14px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.04);
+      font-weight:600;font-size:14px;
+    }
+    .btn.primary{
+      background:linear-gradient(135deg,rgba(183,255,222,.2),rgba(164,200,255,.18));
+      border-color:rgba(183,255,222,.3);
+    }
+    .hero{
+      margin-top:28px;
+      display:grid;grid-template-columns:1.2fr .8fr;gap:18px;
+    }
+    @media(max-width:900px){.hero{grid-template-columns:1fr}}
+    .panel{
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--line);
+      border-radius:28px;
+      padding:28px;
+      box-shadow:var(--shadow);
+    }
+    h1{
+      font-size:42px;line-height:1.05;letter-spacing:-0.04em;margin:10px 0;
+    }
+    .sub{color:var(--muted);max-width:60ch}
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+    .card{
+      background:rgba(0,0,0,.25);
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:16px;margin-bottom:12px;
+    }
+    .section{margin-top:36px}
+    .section h2{margin-bottom:12px}
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    @media(max-width:900px){.pricing{grid-template-columns:1fr}}
+    .price{
+      font-size:26px;font-weight:800;margin-top:6px;
+    }
+    footer{
+      margin-top:48px;
+      padding-top:18px;
+      border-top:1px solid var(--line);
+      display:flex;justify-content:space-between;flex-wrap:wrap;
+      color:var(--muted);font-size:13px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <div class="brand">
+        <div class="logo">✓</div>
+        <div>
+          <div>HannsFree</div>
+          <div style="font-size:12px;color:var(--muted)">Hands-Free Revenue Systems</div>
+        </div>
+      </div>
+      <div>
+        <a class="btn primary" href="https://wa.me/447438234021" target="_blank">WhatsApp</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div class="panel">
+        <h1>
+          Stop losing customers <span style="color:var(--accent)">before</span> they call  
+          and <span style="color:var(--accent2)">after</span> they try.
+        </h1>
+        <p class="sub">
+          HannsFree installs quiet revenue systems for local businesses.  
+          We optimise how customers decide on Google — then recover missed enquiries automatically.
+        </p>
+
+        <div class="actions">
+          <a class="btn primary" href="https://wa.me/447438234021" target="_blank">
+            Message on WhatsApp
+          </a>
+          <a class="btn" href="mailto:hannsfree100@gmail.com">
+            Email
+          </a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="card">
+          <b>Service 01 — Google Decision Control</b>
+          <p class="sub">
+            Optimise your Google Business Profile so customers choose you in seconds.
+          </p>
+        </div>
+        <div class="card">
+          <b>Service 02 — Customer Leakage System</b>
+          <p class="sub">
+            Missed call or message → instant follow-up → booking link.
+          </p>
+        </div>
+        <div class="card" style="font-size:13px;color:var(--muted)">
+          Live demo available — we run this system on ourselves.
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Pricing</h2>
+      <div class="pricing">
+        <div class="panel">
+          <b>Google Decision Control</b>
+          <div class="price">£150–£300</div>
+          <p class="sub">One-off optimisation</p>
+        </div>
+        <div class="panel">
+          <b>Leakage System</b>
+          <div class="price">£150 setup + £75/mo</div>
+          <p class="sub">Missed enquiry recovery</p>
+        </div>
+        <div class="panel">
+          <b>Stacked System</b>
+          <div class="price">From £250 + £100/mo</div>
+          <p class="sub">Decision control + recovery</p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div>© <span id="y"></span> HannsFree • London</div>
+      <div>
+        <a href="https://wa.me/447438234021" target="_blank">WhatsApp</a> ·
+        <a href="mailto:hannsfree100@gmail.com">Email</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
